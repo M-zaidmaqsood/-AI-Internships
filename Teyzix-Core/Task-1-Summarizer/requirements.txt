@@ -1,0 +1,5 @@
+nltk==3.8.1
+scikit-learn
+PyMuPDF
+fpdf2
+matplotlib
