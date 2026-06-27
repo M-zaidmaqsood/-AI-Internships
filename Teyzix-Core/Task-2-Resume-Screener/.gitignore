@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+results/
+*.faiss
+*.pkl
+*.pdf
+sample_data/
